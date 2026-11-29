@@ -1,0 +1,136 @@
+/* Custom styles for the Amir landing page.
+   We use Bootstrap classes for most things and only add
+   custom CSS here where Bootstrap is not enough. */
+
+/* ---------- Colors and fonts ---------- */
+:root {
+  /* Accent color of the brand: warm terracotta */
+  --accent-color: #b34a2c;
+  --accent-dark: #8f3a21;
+  --heading-font: 'Poppins', sans-serif;
+  --body-font: 'Inter', sans-serif;
+}
+
+body {
+  font-family: var(--body-font);
+  color: #2b2b2b;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+.navbar-brand,
+.btn {
+  font-family: var(--heading-font);
+}
+
+h2 {
+  font-weight: 700;
+}
+
+/* Smooth scrolling for the navbar anchor links */
+html {
+  scroll-behavior: smooth;
+  /* so the fixed navbar does not cover the section titles */
+  scroll-padding-top: 80px;
+}
+
+/* ---------- Hero fade-in animation ---------- */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fade-in 0.9s ease both;
+}
+
+/* a small delay so the image appears right after the text */
+.fade-in-slow {
+  animation: fade-in 0.9s ease 0.3s both;
+}
+
+/* ---------- Shared image styles ---------- */
+/* keep every category/product image the same shape */
+.card-img-top {
+  height: 300px;
+  object-fit: cover;
+}
+
+/* square images used in the gallery */
+.square-img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+/* hero image */
+.hero-img {
+  height: 100%;
+  min-height: 320px;
+  max-height: 520px;
+  object-fit: cover;
+}
+
+/* ---------- Buttons and badges ---------- */
+.btn-accent {
+  background-color: var(--accent-color);
+  border-color: var(--accent-color);
+  color: #ffffff;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+  background-color: var(--accent-dark);
+  border-color: var(--accent-dark);
+  color: #ffffff;
+}
+
+.text-accent {
+  color: var(--accent-color);
+}
+
+/* the small badge on product cards */
+.product-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 2;
+}
+
+/* ---------- Special offer banner ---------- */
+.offer-banner {
+  background-color: var(--accent-color);
+  color: #ffffff;
+}
+
+/* ---------- Testimonials ---------- */
+.testimonial-text {
+  font-style: italic;
+}
+
+/* ---------- Back to top button ---------- */
+.back-to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 5;
+}
+
+/* hover effect on category and product cards */
+.hover-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hover-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
