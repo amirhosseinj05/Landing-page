@@ -5,25 +5,25 @@ const categories = [
   {
     id: 1,
     title: 'Men',
-    image: 'https://picsum.photos/seed/amir-men/600/750',
+    image: '/images/men-collection.jpg',
     alt: 'A man wearing a casual outfit from the men collection',
   },
   {
     id: 2,
     title: 'Women',
-    image: 'https://picsum.photos/seed/amir-women/600/750',
+    image: '/images/women-collection.jpg',
     alt: 'A woman wearing a casual outfit from the women collection',
   },
   {
     id: 3,
     title: 'Accessories',
-    image: 'https://picsum.photos/seed/amir-accessories/600/750',
+    image: '/images/Accessories.jpg',
     alt: 'Hats, bags and other accessories on a table',
   },
   {
     id: 4,
     title: 'New Arrivals',
-    image: 'https://picsum.photos/seed/amir-new/600/750',
+    image: '/images/New-Arrivals.jpg',
     alt: 'New clothing arrivals hanging on a rack',
   },
 ]
