@@ -33,7 +33,7 @@ function Hero() {
           <Col md={6} className="fade-in-slow">
             {/* TODO: replace the placeholder image with a real store photo */}
             <img
-              src="https://picsum.photos/seed/amir-hero/800/600"
+              src="/images/Amir-collection.jpg"
               alt="Two young people wearing the new Amir collection"
               className="img-fluid rounded-3 shadow hero-img"
             />
