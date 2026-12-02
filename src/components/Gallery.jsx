@@ -19,7 +19,7 @@ function Gallery() {
             <Col key={number}>
               {/* TODO: replace the placeholders with real Instagram photos */}
               <img
-                src={`https://picsum.photos/seed/amir-gallery-${number}/400/400`}
+                src={`/images/gallery-${number}.jpg`}
                 alt={`Photo from the Amir Instagram feed number ${number}`}
                 className="square-img rounded"
               />

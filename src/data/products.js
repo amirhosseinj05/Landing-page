@@ -7,7 +7,7 @@ const products = [
     name: 'Classic Denim Jacket',
     price: '$45',
     badge: 'Sale',
-    image: '/images/denim-jacket.jpg',
+    image: '/images/gallery-5.jpg',
     alt: 'Classic blue denim jacket on a hanger',
   },
   {
@@ -15,7 +15,7 @@ const products = [
     name: 'Oversized Cotton T-Shirt',
     price: '$19',
     badge: 'New',
-    image: '/images/cotton-tshirt.jpg',
+    image: '/images/gallery-4.jpg',
     alt: 'White oversized t-shirt folded on a table',
   },
   {
@@ -23,7 +23,7 @@ const products = [
     name: 'Summer Linen Shirt',
     price: '$29',
     badge: null,
-    image: '/images/linen-shirt.jpg',
+    image: '/images/gallery-8.jpg',
     alt: 'Light beige linen shirt on a mannequin',
   },
   {
@@ -31,7 +31,7 @@ const products = [
     name: 'Casual Midi Skirt',
     price: '$24',
     badge: 'New',
-    image: '/images/Casual-Midi-Skirt.jpg',
+    image: '/images/gallery-3.jpg',
     alt: 'Casual midi skirt in a soft green color',
   },
   {
@@ -39,7 +39,7 @@ const products = [
     name: 'Knit Winter Cardigan',
     price: '$39',
     badge: null,
-    image: '/images/Knit-Winter-Cardigan.jpg',
+    image: '/images/gallery-7.jpg',
     alt: 'Warm knit cardigan in a brown color',
   },
   {
@@ -47,7 +47,7 @@ const products = [
     name: 'Everyday Cargo Pants',
     price: '$34',
     badge: 'Sale',
-    image: '/images/Everyday-Cargo-Pants.jpg',
+    image: '/images/gallery-6.jpg',
     alt: 'Grey cargo pants laid flat on a bed',
   },
 ]
